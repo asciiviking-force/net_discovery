@@ -1,0 +1,27 @@
+# 网络自动发现配置文件
+# 复制本文件为 config.yaml 并填入真实凭据:
+#   cp config.yaml.example config.yaml
+
+# 凭据配置 — 支持单组或多组（按顺序尝试，第一个成功的即采用）
+# 单组写法:
+#   credentials:
+#     username: admin
+#     password: your_password
+#     secret:   enable_pass
+# 多组写法:
+credentials:
+  - username: admin
+    password: changeme
+    secret:              # enable password (可选)
+  - username: backup_user
+    password: changeme
+    secret:
+
+seed_devices:
+  - 192.168.1.1        # 起始设备 IP，可添加多个
+  - 192.168.1.2
+
+# 可选配置
+ssh_port: 22
+timeout: 30
+max_depth: 10            # 最大递归深度，防止无限遍历

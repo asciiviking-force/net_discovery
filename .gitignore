@@ -1,0 +1,36 @@
+# ─── 敏感配置（含密码） ───
+config.yaml
+config*.yml
+!config.yaml.example
+
+# ─── IP 清单（可能含内网地址） ───
+hosts.txt
+ip_list*.txt
+*_hosts.txt
+
+# ─── 发现结果（含内网拓扑信息） ───
+raw_data_*.json
+discovery_results*.txt
+topology*.mmd
+
+# ─── Python ───
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+venv/
+.venv/
+
+# ─── IDE ───
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ─── OS ───
+.DS_Store
+Thumbs.db
